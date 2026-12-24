@@ -81,7 +81,19 @@ const LOJA={
 const AVALIACOES=[];
 // ======================
 const $=i=>document.getElementById(i);
-if(LOJA.link&&LOJA.preco){$('link').href=LOJA.link;$('link').hidden=false;$('preco').textContent=LOJA.preco;$('preco').hidden=false;$('breve').hidden=true;$('link').addEventListener('click',()=>{if(window.fbq)fbq('track','InitiateCheckout',{value:37.90,currency:'BRL'})})}
+if(LOJA.link&&LOJA.preco){
+  const destino=new URL(LOJA.link), origem=new URLSearchParams(location.search);
+  for(const chave of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']){
+    const valor=origem.get(chave);
+    if(valor && /^[A-Za-z0-9_-]{1,100}$/.test(valor)) destino.searchParams.set(chave,valor);
+  }
+  $('link').href=destino.href;
+  $('link').hidden=false;
+  $('preco').textContent=LOJA.preco;
+  $('preco').hidden=false;
+  $('breve').hidden=true;
+  // A Greenn envia InitiateCheckout ao preencher os dados pessoais e Purchase após pagamento.
+}
 if(LOJA.vendedor)$('vend').textContent+=' '+LOJA.vendedor;
 for(const a of AVALIACOES){const li=document.createElement('li'),e=document.createElement('p'),q=document.createElement('blockquote'),n=document.createElement('strong');e.textContent='★★★★★';e.setAttribute('aria-hidden','true');q.textContent=a.texto;n.textContent=a.nome;li.append(e,q,n);$('lista').append(li);$('dep').hidden=false}
 const h=new Date(),d=Math.round((Date.UTC(2027,1,6)-Date.UTC(h.getFullYear(),h.getMonth(),h.getDate()))/864e5);
