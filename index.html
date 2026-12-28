@@ -62,6 +62,36 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 <style>.dentro .w>p{max-width:38em;margin-top:14px}.pags{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px max(20px,calc((100vw - 1140px)/2)) 24px}.pags li{flex:0 0 min(290px,74vw);scroll-snap-align:center}.pags img{border:1px solid #c9cee6}.pags figcaption{font-weight:700;margin-top:12px}
 .setas{display:flex;gap:10px}.setas button{font:700 16px "DM Sans",sans-serif;min-height:44px;padding:0 18px;background:#fff;color:var(--tinta);border:2px solid var(--azul);border-radius:6px;cursor:pointer}</style>
 <section class="dentro faixa" id="amostra"><div class="w"><h2>Veja por dentro</h2><p>Explore algumas das 52 páginas do kit. São 24 no guia principal e 28 no Treino da Folia. Toque em uma página para ampliar.</p></div><ul class="pags" id="pags" tabindex="0" aria-label="Páginas do e-book"><li><figure><img src="img/p7.jpg" width="758" height="1075" loading="lazy" alt="Página do e-book: Calendário das 6 semanas"><figcaption>Calendário das 6 semanas</figcaption></figure></li><li><figure><img src="img/p8.jpg" width="758" height="1075" loading="lazy" alt="Página do e-book: Tarefas de cada semana"><figcaption>Tarefas de cada semana</figcaption></figure></li><li><figure><img src="img/p11.jpg" width="758" height="1075" loading="lazy" alt="Página do e-book: Ideias de refeições"><figcaption>Ideias de refeições</figcaption></figure></li><li><figure><img src="img/p15.jpg" width="758" height="1075" loading="lazy" alt="Página do e-book: Receitas de clássicos"><figcaption>Receitas de clássicos</figcaption></figure></li><li><figure><img src="img/p18.jpg" width="758" height="1075" loading="lazy" alt="Página do e-book: Treino em casa"><figcaption>Treino em casa</figcaption></figure></li><li><figure><img src="img/p21.jpg" width="758" height="1075" loading="lazy" alt="Página do e-book: Guia da folia"><figcaption>Guia da folia</figcaption></figure></li></ul><div class="w setas"><button id="ant" type="button">Anterior</button><button id="prox" type="button">Próxima</button></div></section>
+<style>
+.comparacoes{background:#e5f7f3;text-align:center}
+.comparacoes p{margin:12px auto 26px;font-size:16px}
+.duplas{display:grid;grid-template-columns:repeat(2,1fr);align-items:start;gap:28px;max-width:888px;margin:auto}
+.duplas figure{border-radius:16px;overflow:hidden;box-shadow:0 8px 20px #141b4d14}
+.duplas figcaption{display:grid;grid-template-columns:1fr 1fr;font-size:16px;font-weight:700}
+.duplas span{padding:9px;background:var(--azul);color:white}
+.duplas span+span{background:var(--sol);color:var(--tinta)}
+.duplas img{width:100%;height:auto}
+@media(max-width:640px){
+  .duplas{grid-template-columns:1fr;max-width:420px;gap:24px}
+  .comparacoes p{font-size:15px;max-width:32ch;text-wrap:balance}
+}
+</style>
+<section class="comparacoes faixa" id="comparacoes" aria-labelledby="titulo-fotos">
+  <div class="w">
+    <h2 id="titulo-fotos">Antes e depois</h2>
+    <p>Fotos enviadas por clientes. Os resultados variam de pessoa para pessoa.</p>
+    <div class="duplas">
+      <figure>
+        <figcaption><span>Antes</span><span>Depois</span></figcaption>
+        <img src="img/antes-depois-1.png" width="447" height="447" loading="lazy" alt="Comparação frontal lado a lado, com roupa azul à esquerda e vermelha à direita.">
+      </figure>
+      <figure>
+        <figcaption><span>Antes</span><span>Depois</span></figcaption>
+        <img src="img/antes-depois-2.png" width="413" height="484" loading="lazy" alt="Comparação frontal lado a lado, com short preto à esquerda e peça vermelha à direita.">
+      </figure>
+    </div>
+  </div>
+</section>
 <style>.plano{background:var(--sol)}.plano .w>p{max-width:36em;margin:14px 0 36px}.sem{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:end;gap:10px}.sem li{background:var(--azul);color:#fff;padding:18px 16px;display:flex;flex-direction:column}.sem b{font:400 46px/1 Anton,sans-serif}.sem h3{font-size:17px;line-height:1.3;margin:auto 0 6px;padding-top:18px}.sem p{font-size:15px}
 .sem li:nth-child(1){min-height:200px}.sem li:nth-child(2){min-height:228px}.sem li:nth-child(3){min-height:256px}.sem li:nth-child(4){min-height:284px}.sem li:nth-child(5){min-height:312px}.sem li:nth-child(6){min-height:340px;background:#B81560}
 @media(max-width:900px){.sem{grid-template-columns:minmax(0,1fr)}.sem li,.sem li:nth-child(n){min-height:0;display:grid;grid-template-columns:44px 1fr;column-gap:14px}.sem b{grid-row:span 2}.sem h3{padding:0;margin:0}}</style>
@@ -73,7 +103,7 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 <style>.quem .w{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}.quem h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:18px}.quem li{padding:10px 0;border-bottom:1px solid #c9cee6}@media(max-width:760px){.quem .w{grid-template-columns:minmax(0,1fr)}}</style>
 <section class="quem faixa"><div class="w"><div><h2>É para você se</h2><ul><li>Quer mudar a rotina sem largar a comida de casa</li><li>Tem pouco tempo e nenhum equipamento</li><li>Prefere tarefas curtas para marcar a cada semana</li><li>Quer curtir a folia com mais disposição</li></ul></div>
 <div><h2>Fale antes com um profissional se</h2><ul><li>Tem diabetes, pressão alta ou doença do coração, dos rins ou do fígado</li><li>Toma remédio de uso contínuo</li><li>Está grávida, amamentando ou tentando engravidar</li><li>Tem ou já teve transtorno alimentar</li><li>Tem menos de 18 ou mais de 65 anos</li><li>Tem dor ou lesão que limita o movimento</li></ul></div></div></section>
-<style>.dep{background:#EAF7F5}.dep ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:36px;margin-top:32px}.dep li p{color:var(--sol);letter-spacing:2px;margin-bottom:8px;font-size:15px}.dep blockquote{margin:0 0 12px;font-size:19px}</style>
+<style>.dep{background:#EAF7F5}.dep ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:36px;margin-top:32px}.dep li{background:#fff;border-radius:16px;padding:24px;border-top:4px solid var(--sol)}.dep blockquote{margin:0 0 12px;font-size:19px}</style>
 <section class="dep faixa" id="dep" hidden><div class="w"><h2>O que os leitores contam</h2><ul id="lista"></ul></div></section>
 <style>.compra{background:var(--azul);color:#fff}.compra .w{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:56px;align-items:center;max-width:920px}.compra li{padding:6px 0}.compra ul{margin:18px 0 22px}.preco{font:400 56px/1.1 Anton,sans-serif;margin-bottom:20px}.breve{font-weight:700;font-size:20px;color:var(--sol)}.compra small{display:block;font-size:15px;margin-top:16px}@media(max-width:700px){.compra .w{grid-template-columns:minmax(0,1fr);gap:32px}.compra img{width:170px}}</style>
 <section class="compra faixa" id="comprar"><div class="w"><div class="capas"><img class="livro" src="img/p1.jpg" alt="Leve até o Carnaval"><img class="livro" src="img/t1.jpg" alt="Treino da Folia"></div><div><h2>Leve até o Carnaval</h2><ul><li>E-book em PDF, 24 páginas</li><li>Calendário de 6 semanas e diário para preencher</li><li>10 receitas e lista de compras</li><li>Treino em casa com progressão</li><li>Guia para comer, beber e se hidratar nos blocos</li><li><strong>Bônus:</strong> Treino da Folia, e-book com 16 exercícios ilustrados</li></ul><div class="promo"><strong>Promoção</strong><span>De <s>R$ 37,90</s> por</span> <b id="preco">R$ 29,90</b></div><p style="margin-bottom:16px">Pagamento único. Os dois PDFs ficam disponíveis após a aprovação do pagamento. Selecione Pix ou 1x no cartão na Greenn. O parcelamento tem acréscimo. Os extras do checkout são opcionais.</p><a class="bt" data-pagar href="https://payfast.greenn.com.br/216795/offer/3TKvmA?ch_id=146976&amp;b_id_1=217874&amp;b_offer_1=JaDceN&amp;ob=cQKXobNJCMso" id="link">Comprar por R$ 29,90</a><small>Você tem 7 dias para desistir da compra e receber o dinheiro de volta.</small></div></div></section>
@@ -161,7 +191,13 @@ const LOJA={
 };
 // Só depoimentos reais, de quem leu este e-book e autorizou o uso.
 // A seção aparece sozinha quando houver pelo menos um.
-const AVALIACOES=[];
+const AVALIACOES=[
+  {nome:'Giovana Correia', texto:'Me ajudou a enxergar o emagrecimento de um jeito mais leve, sem culpa e sem dieta maluca.'},
+  {nome:'Roberta Gonçalves', texto:'Leitura simples e direta. As ideias de rotina e hábitos são fáceis de aplicar no dia a dia.'},
+  {nome:'Murilo Lemes', texto:'Gostei porque não promete milagre. É um passo de cada vez, com constância e equilíbrio.'},
+  {nome:'Maria Fernanda', texto:'O livro motiva sem pressionar. Terminei com vontade de cuidar melhor da alimentação e me movimentar mais.'},
+  {nome:'João dos Santos', texto:'Perfeito para quem quer chegar ao Carnaval se sentindo mais leve, com hábitos sustentáveis e sem sofrimento.'},
+];
 // ======================
 const $=i=>document.getElementById(i);
 if(LOJA.link&&LOJA.preco){
@@ -180,7 +216,7 @@ if(LOJA.link&&LOJA.preco){
   // A Greenn envia InitiateCheckout ao preencher os dados pessoais e Purchase após pagamento.
 }
 if(LOJA.vendedor)$('vend').textContent+=' '+LOJA.vendedor;
-for(const a of AVALIACOES){const li=document.createElement('li'),e=document.createElement('p'),q=document.createElement('blockquote'),n=document.createElement('strong');e.textContent='★★★★★';e.setAttribute('aria-hidden','true');q.textContent=a.texto;n.textContent=a.nome;li.append(e,q,n);$('lista').append(li);$('dep').hidden=false}
+for(const a of AVALIACOES){const li=document.createElement('li'),q=document.createElement('blockquote'),n=document.createElement('strong');q.textContent=a.texto;n.textContent=a.nome;li.append(q,n);$('lista').append(li);$('dep').hidden=false}
 const h=new Date(),d=Math.round((Date.UTC(2027,1,6)-Date.UTC(h.getFullYear(),h.getMonth(),h.getDate()))/864e5);
 if(d>1)$('dias').textContent='Faltam '+d+' dias para o sábado de Carnaval.';
 const atalho=document.querySelector('.atalho');
